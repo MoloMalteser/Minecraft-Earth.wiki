@@ -1,1 +1,1 @@
-Welcome to the Minecraft-Earth wiki!
+Welcome to the Minecraft-Earth-Revival wiki!
